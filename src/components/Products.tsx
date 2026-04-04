@@ -5,8 +5,6 @@ import Image from 'next/image';
 const products = [
   { img: '/p-ejecutivos.png', label: 'Ejecutivos', tag: 'Corporativo', desc: 'Elegancia y profesionalismo para tu equipo directivo.' },
   { img: '/p-industrial.png', label: 'Industriales / Seguridad', tag: 'Industrial', desc: 'Resistentes y certificados para ambientes de alto riesgo.' },
-  { img: '/p-medico.png', label: 'Médicos', tag: 'Salud', desc: 'Comodidad e higiene para el sector salud.' },
-  { img: '/p-gastro.png', label: 'Gastronómicos', tag: 'Gastronomía', desc: 'Estilo y practicidad para chefs y personal de servicio.' },
   { img: '/p-promo.png', label: 'Promocionales', tag: 'Marketing', desc: 'Refuerza tu marca en ferias, eventos y lanzamientos.' },
 ];
 

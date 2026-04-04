@@ -4,9 +4,6 @@ import { useState } from 'react';
 const uniformTypes = [
   'Ejecutivo / Corporativo',
   'Industrial / Seguridad',
-  'Médico / Salud',
-  'Gastronómico',
-  'Deportivo',
   'Promocional',
   'Otro',
 ];

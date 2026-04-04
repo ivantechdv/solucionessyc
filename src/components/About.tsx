@@ -14,7 +14,7 @@ export default function About() {
     <section id="nosotros" className="section-padding bg-[var(--white)] overflow-hidden">
       <div className="container-wide">
         <div className="grid lg:grid-cols-2 gap-20 items-center">
-          
+
           {/* Left: Interactive Image with Tilt */}
           <div className="reveal order-last lg:order-first">
             <Tilt intensity={20}>
@@ -26,7 +26,7 @@ export default function About() {
                   className="object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent pointer-events-none" />
-                
+
                 {/* Floating Micro-Card inside the image area */}
                 <div className="absolute bottom-8 left-8 right-8 glass-card p-6 rounded-2xl border border-white/20">
                   <div className="text-white font-bold text-lg mb-1">✓ Calidad Premium</div>
@@ -44,16 +44,15 @@ export default function About() {
               <span className="text-[var(--primary)]">confianza</span>
             </h2>
             <p className="section-subtitle mb-8 text-[#506677]">
-              En Soluciones SYC llevamos más de una década vistiendo a los equipos más exigentes
-              de Chile. Somos expertos en diseño, fabricación y distribución de uniformes
+              En Soluciones SYC somos expertos en diseño, fabricación y distribución de uniformes
               corporativos que transmiten identidad, compromiso y profesionalismo.
             </p>
-            
+
             {/* Values Mini-Grid */}
             <div className="grid sm:grid-cols-2 gap-6 mt-12">
               {values.map((v, i) => (
-                <div 
-                  key={v.title} 
+                <div
+                  key={v.title}
                   className="reveal flex gap-4 items-start"
                   style={{ transitionDelay: `${0.3 + i * 0.1}s` }}
                 >

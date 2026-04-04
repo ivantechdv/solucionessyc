@@ -4,7 +4,7 @@ import Navbar from '@/components/Navbar';
 import Hero from '@/components/Hero';
 import About from '@/components/About';
 import Services from '@/components/Services';
-import CounterSection from '@/components/CounterSection';
+// import CounterSection from '@/components/CounterSection';
 import Products from '@/components/Products';
 import CatalogBanner from '@/components/CatalogBanner';
 import Gallery from '@/components/Gallery';
@@ -26,7 +26,7 @@ export default function Home() {
       <main>
         <Hero onQuote={() => setQuoteOpen(true)} />
         <About />
-        <CounterSection />
+        {/* <CounterSection /> */}
         <Services />
         <Products />
         <CatalogBanner onQuote={() => setQuoteOpen(true)} />
@@ -38,7 +38,7 @@ export default function Home() {
 
       {/* Floating WhatsApp Button */}
       <a
-        href="https://wa.me/56930730878?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20uniformes%20corporativos"
+        href="https://wa.me/56926149865?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20uniformes%20corporativos"
         target="_blank"
         rel="noreferrer"
         className="whatsapp-btn"

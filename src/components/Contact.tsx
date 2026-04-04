@@ -4,9 +4,6 @@ import { useEffect, useRef, useState } from 'react';
 const uniformTypes = [
   'Ejecutivo / Corporativo',
   'Industrial / Seguridad',
-  'Médico / Salud',
-  'Gastronómico',
-  'Deportivo',
   'Promocional',
   'Otro',
 ];
@@ -55,8 +52,8 @@ export default function Contact({ onQuote }: { onQuote: () => void }) {
           <div className="fade-in">
             <div style={{ display: 'flex', flexDirection: 'column', gap: 28 }}>
               {[
-                { icon: '📧', label: 'Email', val: 'hablemos@solucionessyc.cl', href: 'mailto:hablemos@solucionessyc.cl' },
-                { icon: '📱', label: 'WhatsApp', val: '+56 9 3073 0878', href: 'https://wa.me/56930730878?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20uniformes%20corporativos' },
+                { icon: '📧', label: 'Email', val: 'hablemos@solucionsyc.cl', href: 'mailto:hablemos@solucionsyc.cl' },
+                { icon: '📱', label: 'WhatsApp', val: '+56 9 2614 9865', href: 'https://wa.me/56926149865?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20uniformes%20corporativos' },
                 { icon: '📍', label: 'Cobertura', val: 'Despacho a todo Chile', href: null },
               ].map(c => (
                 <div key={c.label} style={{ display: 'flex', gap: 16, alignItems: 'flex-start' }}>
