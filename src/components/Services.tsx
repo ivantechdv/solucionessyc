@@ -57,7 +57,7 @@ export default function Services() {
         <div className="reveal text-center mb-20">
           <div className="section-label" style={{ backgroundColor: '#7eba45', color: '#ffffff', border: 'none', marginBottom: '1rem' }}>Lo que hacemos</div>
           <h2 className="section-title" style={{ color: '#ffffff', textShadow: '0 2px 10px rgba(0,0,0,0.5)', fontSize: '3rem', fontWeight: 900 }}>Nuestros Servicios</h2>
-          <p className="section-subtitle mx-auto max-w-2xl" style={{ color: '#ffffff', opacity: 1, fontSize: '1.2rem', textShadow: '0 1px 5px rgba(0,0,0,0.3)', maxWidth: '850px' }}>
+          <p className="section-subtitle" style={{ color: '#ffffff', opacity: 1, fontSize: '1.2rem', textShadow: '0 1px 5px rgba(0,0,0,0.3)', textAlign: 'center', margin: '0 auto', maxWidth: '850px' }}>
             Soluciones completas de principio a fin para vestir a tu equipo con los más altos estándares de calidad y diseño técnico en Chile.
           </p>
         </div>

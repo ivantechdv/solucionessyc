@@ -35,11 +35,8 @@ export default function Navbar({ onQuote }: { onQuote: () => void }) {
         right: 0,
         zIndex: 9997,
         transition: 'all 0.3s ease',
-        ...(scrolled
-          ? {}
-          : { background: 'transparent', backdropFilter: 'none', borderBottom: 'none' }),
       }}
-      className={scrolled ? 'glass' : ''}
+      className='glass'
     >
       <div className="container-wide" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: 72 }}>
         {/* Logo */}
@@ -50,10 +47,6 @@ export default function Navbar({ onQuote }: { onQuote: () => void }) {
             textDecoration: 'none',
             display: 'flex',
             alignItems: 'center',
-            background: '#fff',
-            padding: '4px 8px',
-            borderRadius: '10px',
-            boxShadow: '0 4px 20px rgba(0,0,0,0.15)'
           }}
         >
           <img src="/logo.png" alt="Soluciones SYC" style={{ width: 165, objectFit: 'contain', display: 'block' }} />
@@ -67,15 +60,15 @@ export default function Navbar({ onQuote }: { onQuote: () => void }) {
               href={item.href}
               onClick={e => { e.preventDefault(); handleNav(item.href); }}
               style={{
-                color: 'rgba(255,255,255,0.85)',
+                color: '#000000b4',
                 textDecoration: 'none',
                 fontSize: '0.875rem',
                 fontWeight: 600,
                 letterSpacing: '0.3px',
                 transition: 'color 0.2s',
               }}
-              onMouseEnter={e => (e.currentTarget.style.color = '#fff')}
-              onMouseLeave={e => (e.currentTarget.style.color = 'rgba(255,255,255,0.85)')}
+              onMouseEnter={e => (e.currentTarget.style.color = 'var(--primary)')}
+              onMouseLeave={e => (e.currentTarget.style.color = '#000')}
             >
               {item.label}
             </a>
@@ -92,30 +85,32 @@ export default function Navbar({ onQuote }: { onQuote: () => void }) {
           className="mobile-menu-btn"
           aria-label="Menú"
         >
-          <div style={{ width: 24, height: 2, background: '#fff', marginBottom: 5, transition: 'all 0.3s', transform: mobileOpen ? 'rotate(45deg) translateY(7px)' : 'none' }} />
-          <div style={{ width: 24, height: 2, background: '#fff', marginBottom: 5, opacity: mobileOpen ? 0 : 1, transition: 'all 0.3s' }} />
-          <div style={{ width: 24, height: 2, background: '#fff', transition: 'all 0.3s', transform: mobileOpen ? 'rotate(-45deg) translateY(-7px)' : 'none' }} />
+          <div style={{ width: 24, height: 2, background: '#000', marginBottom: 5, transition: 'all 0.3s', transform: mobileOpen ? 'rotate(45deg) translateY(7px)' : 'none' }} />
+          <div style={{ width: 24, height: 2, background: '#000', marginBottom: 5, opacity: mobileOpen ? 0 : 1, transition: 'all 0.3s' }} />
+          <div style={{ width: 24, height: 2, background: '#000', transition: 'all 0.3s', transform: mobileOpen ? 'rotate(-45deg) translateY(-7px)' : 'none' }} />
         </button>
       </div>
 
       {/* Mobile Menu */}
-      {mobileOpen && (
-        <div style={{ background: 'rgba(10,22,40,0.98)', padding: '16px 24px 24px', display: 'flex', flexDirection: 'column', gap: 4 }}>
-          {navItems.map(item => (
-            <a
-              key={item.href}
-              href={item.href}
-              onClick={e => { e.preventDefault(); handleNav(item.href); }}
-              style={{ color: '#fff', textDecoration: 'none', fontSize: '1rem', fontWeight: 600, padding: '12px 0', borderBottom: '1px solid rgba(255,255,255,0.06)' }}
-            >
-              {item.label}
-            </a>
-          ))}
-          <button className="btn-primary" onClick={() => { setMobileOpen(false); onQuote(); }} style={{ marginTop: 16, width: '100%', justifyContent: 'center' }}>
-            Cotiza Aquí
-          </button>
-        </div>
-      )}
+      {
+        mobileOpen && (
+          <div style={{ background: 'rgba(10,22,40,0.98)', padding: '16px 24px 24px', display: 'flex', flexDirection: 'column', gap: 4 }}>
+            {navItems.map(item => (
+              <a
+                key={item.href}
+                href={item.href}
+                onClick={e => { e.preventDefault(); handleNav(item.href); }}
+                style={{ color: '#fff', textDecoration: 'none', fontSize: '1rem', fontWeight: 600, padding: '12px 0', borderBottom: '1px solid rgba(255,255,255,0.06)' }}
+              >
+                {item.label}
+              </a>
+            ))}
+            <button className="btn-primary" onClick={() => { setMobileOpen(false); onQuote(); }} style={{ marginTop: 16, width: '100%', justifyContent: 'center' }}>
+              Cotiza Aquí
+            </button>
+          </div>
+        )
+      }
 
       {/* Animated Light Beam (Swoosh Border) */}
       <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, height: '2px', overflow: 'hidden', zIndex: 9999 }}>
@@ -141,6 +136,6 @@ export default function Navbar({ onQuote }: { onQuote: () => void }) {
           100% { transform: translateX(100vw); }
         }
       `}</style>
-    </nav>
+    </nav >
   );
 }

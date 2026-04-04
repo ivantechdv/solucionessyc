@@ -66,12 +66,12 @@ export default function Footer() {
           <div style={{ color: '#fff', fontWeight: 700, fontSize: '0.85rem', marginBottom: 16, letterSpacing: 1 }}>CONTACTO</div>
           <div style={{ color: '#fff', fontSize: '0.875rem', marginBottom: 10, lineHeight: 1.5 }}>
             📧{' '}
-            <a href="mailto:hablemos@solucionessyc.cl" style={{ color: '#fff', textDecoration: 'none' }}>
-              hablemos@solucionessyc.cl
+            <a href="mailto:hablemos@solucionsyc.cl" style={{ color: '#fff', textDecoration: 'none' }}>
+              hablemos@solucionsyc.cl
             </a>
           </div>
           <div style={{ color: '#fff', fontSize: '0.875rem', marginBottom: 10 }}>
-            📱 +56 9 3073 0878
+            📱 +56 9 2614 9865
           </div>
           <div style={{ color: '#fff', fontSize: '0.875rem', marginBottom: 20 }}>
             🌍 Cobertura en todo Chile
