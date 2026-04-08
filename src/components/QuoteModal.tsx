@@ -87,7 +87,7 @@ export default function QuoteModal({ onClose }: { onClose: () => void }) {
               />
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0 16px' }}>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-x-4">
               <div className="form-group">
                 <label>Correo electrónico *</label>
                 <input
@@ -112,7 +112,7 @@ export default function QuoteModal({ onClose }: { onClose: () => void }) {
               </div>
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0 16px' }}>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-x-4">
               <div className="form-group">
                 <label>Tipo de uniforme *</label>
                 <select className="form-control" name="tipo" value={form.tipo} onChange={handleChange} required>

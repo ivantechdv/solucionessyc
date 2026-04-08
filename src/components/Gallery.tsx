@@ -5,8 +5,6 @@ import Image from 'next/image';
 const galleryItems = [
   { img: '/p-ejecutivos.png', label: 'Uniformes Ejecutivos', cols: 1, rows: 2 },
   { img: '/p-industrial.png', label: 'Seg. Industrial', cols: 1, rows: 1 },
-  { img: '/p-medico.png', label: 'Sector Salud', cols: 1, rows: 1 },
-  { img: '/p-gastro.png', label: 'Gastronomía', cols: 1, rows: 1 },
   { img: '/p-promo.png', label: 'Promocionales', cols: 1, rows: 1 },
   { img: '/hero.png', label: 'Equipo Corporativo', cols: 2, rows: 1 },
 ];
@@ -46,42 +44,27 @@ export default function Gallery() {
         </div>
 
         <div
-          className="fade-in"
-          style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(3, 1fr)',
-            gridAutoRows: '220px',
-            gap: 16,
-          }}
+          className="fade-in grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 auto-rows-[300px]"
         >
           {galleryItems.map((item, i) => (
             <div
               key={i}
-              className="gallery-item"
-              style={{
-                gridColumn: `span ${item.cols}`,
-                gridRow: `span ${item.rows}`,
-                position: 'relative',
-                cursor: 'zoom-in',
-              }}
+              className={`gallery-item relative cursor-zoom-in rounded-3xl overflow-hidden group
+                ${item.cols > 1 ? 'lg:col-span-2' : ''}
+                ${item.rows > 1 ? 'lg:row-span-2' : ''}
+              `}
               onClick={() => setLightbox(item.img)}
             >
-              <Image src={item.img} alt={item.label} fill style={{ objectFit: 'cover' }} />
+              <Image 
+                src={item.img} 
+                alt={item.label} 
+                fill 
+                className="object-cover transition-transform duration-700 group-hover:scale-110" 
+              />
               <div
-                style={{
-                  position: 'absolute',
-                  inset: 0,
-                  background: 'linear-gradient(to top, rgba(10,22,40,0.7) 0%, transparent 60%)',
-                  display: 'flex',
-                  alignItems: 'flex-end',
-                  padding: '16px',
-                  opacity: 0,
-                  transition: 'opacity 0.3s ease',
-                }}
-                onMouseEnter={e => ((e.currentTarget as HTMLDivElement).style.opacity = '1')}
-                onMouseLeave={e => ((e.currentTarget as HTMLDivElement).style.opacity = '0')}
+                className="absolute inset-0 bg-gradient-to-t from-[#0a1628]/80 to-transparent flex items-end p-6 opacity-0 hover:opacity-100 transition-opacity duration-300"
               >
-                <span style={{ color: '#fff', fontWeight: 700, fontSize: '0.9rem' }}>{item.label}</span>
+                <span className="text-white font-bold text-sm tracking-wide">{item.label}</span>
               </div>
             </div>
           ))}
@@ -91,46 +74,20 @@ export default function Gallery() {
       {/* Lightbox */}
       {lightbox && (
         <div
-          style={{
-            position: 'fixed',
-            inset: 0,
-            background: 'rgba(0,0,0,0.92)',
-            zIndex: 9999,
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            cursor: 'zoom-out',
-            padding: 24,
-          }}
+          className="fixed inset-0 bg-black/95 z-[9999] flex items-center justify-center p-6 cursor-zoom-out animate-fade-in"
           onClick={() => setLightbox(null)}
         >
-          <div style={{ position: 'relative', maxWidth: 900, width: '100%', aspectRatio: '16/9' }}>
-            <Image src={lightbox} alt="Galería" fill style={{ objectFit: 'contain', borderRadius: 12 }} />
+          <div className="relative max-w-5xl w-full aspect-video">
+            <Image src={lightbox} alt="Galería" fill className="object-contain rounded-2xl" />
           </div>
           <button
             onClick={() => setLightbox(null)}
-            style={{
-              position: 'absolute',
-              top: 24,
-              right: 32,
-              background: 'none',
-              border: 'none',
-              color: '#fff',
-              fontSize: '2rem',
-              cursor: 'pointer',
-              lineHeight: 1,
-            }}
+            className="absolute top-8 right-8 text-white text-4xl hover:text-[var(--primary)] transition-colors"
           >
             ×
           </button>
         </div>
       )}
-
-      <style>{`
-        @media (max-width: 768px) {
-          .gallery-grid { grid-template-columns: 1fr 1fr !important; }
-        }
-      `}</style>
     </section>
   );
 }
