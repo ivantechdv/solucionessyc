@@ -68,15 +68,15 @@ export default function About() {
             </div>
 
             <div
-              className="mt-12 p-8 bg-gradient-to-br from-[#091020] to-[#1a2b4a] rounded-2xl border-l-4 border-[var(--primary)] shadow-lg reveal"
+              className="mt-12 px-8 bg-gradient-to-br from-[#091020] to-[#1a2b4a] rounded-2xl border-l-4 border-[var(--primary)] shadow-lg reveal flex flex-col items-center justify-center"
               style={{ transitionDelay: '0.6s' }}
             >
-              <p className="text-white/90 italic text-lg leading-relaxed">
+              <p className="text-white/90 italic text-lg leading-relaxed text-center p-4">
                 &ldquo;Vestimos equipos que transmiten identidad y compromiso en todo Chile.&rdquo;
               </p>
-              <div className="flex items-center gap-4 mt-6">
-                <div className="w-10 h-1bg-[var(--primary)] rounded-full mr-2" />
-                <p className="text-[var(--primary-light)] font-bold text-sm tracking-widest uppercase">
+              <div className="gap-4 mt-6">
+                <div className="h-1bg-[var(--primary)] rounded-full mr-2" />
+                <p className="text-[var(--primary-light)] font-bold text-sm tracking-widest uppercase text-center">
                   Equipo Soluciones SYC
                 </p>
               </div>

@@ -155,7 +155,7 @@ export default function Contact({ onQuote }: { onQuote: () => void }) {
                   <h3 style={{ fontWeight: 800, fontSize: '1.15rem', color: 'var(--navy)', marginBottom: 24 }}>
                     Formulario de Contacto
                   </h3>
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0 16px' }}>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-x-4">
                     <div className="form-group">
                       <label>Nombre / Empresa *</label>
                       <input className="form-control" name="nombre" value={form.nombre} onChange={handleChange} placeholder="Tu empresa" required />
@@ -165,7 +165,7 @@ export default function Contact({ onQuote }: { onQuote: () => void }) {
                       <input className="form-control" type="email" name="correo" value={form.correo} onChange={handleChange} placeholder="correo@empresa.cl" required />
                     </div>
                   </div>
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0 16px' }}>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-x-4">
                     <div className="form-group">
                       <label>Teléfono</label>
                       <input className="form-control" name="telefono" value={form.telefono} onChange={handleChange} placeholder="+56 9 XXXX XXXX" />
